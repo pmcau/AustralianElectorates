@@ -1,6 +1,3 @@
-using System.IO.Compression;
-using BenchmarkDotNet.Attributes;
-
 // A lookup once the map is loaded. The places cover a small inner city electorate (Sydney), ones
 // whose bounding boxes overlap others (Canberra, Hobart), and large coastal electorates with long,
 // detailed coastlines (Lancelin in Durack, and O'Connor).

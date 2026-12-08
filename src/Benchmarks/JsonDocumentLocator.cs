@@ -1,5 +1,3 @@
-using System.Text.Json;
-
 // The ElectorateLocator parse from 12.10.0, before it streamed: the whole geojson as a string,
 // then a JsonDocument over it. Kept as the baseline for ElectorateLocatorBenchmarks.
 static class JsonDocumentLocator

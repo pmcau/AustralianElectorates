@@ -1,5 +1,4 @@
 ﻿using GeoJSON.Net.Feature;
-using Newtonsoft.Json;
 using Newtonsoft.Json.Converters;
 
 static class JsonSerializerService

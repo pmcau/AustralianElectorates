@@ -1,5 +1,3 @@
-using BenchmarkDotNet.Attributes;
-
 // Finding electorates by name. FindElectorateScan is the 12.10.0 implementation, which went
 // through every electorate on each call.
 [MemoryDiagnoser]

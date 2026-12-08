@@ -1,8 +1,8 @@
 ﻿using System.Globalization;
 using AecModels;
-using Officer = AustralianElectorates.Officer;
 using Address = AustralianElectorates.Address;
 using Branch = AustralianElectorates.Branch;
+using Officer = AustralianElectorates.Officer;
 using State = AustralianElectorates.State;
 
 static class PartyScraper

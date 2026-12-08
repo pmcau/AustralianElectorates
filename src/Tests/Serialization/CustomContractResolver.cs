@@ -1,5 +1,4 @@
-﻿using Newtonsoft.Json;
-using Newtonsoft.Json.Serialization;
+﻿using Newtonsoft.Json.Serialization;
 
 public class CustomContractResolver :
     DefaultContractResolver
@@ -13,12 +12,11 @@ public class CustomContractResolver :
             return jsonProperties;
         }
 
-        var properties = new List<JsonProperty>
-        {
-            first
-        };
-        properties.AddRange(jsonProperties.Where(_ => _.PropertyName != "properties"));
-        return properties;
+        return
+        [
+            first,
+            .. jsonProperties.Where(_ => _.PropertyName != "properties")
+        ];
     }
 
     protected override JsonProperty CreateProperty(MemberInfo member, MemberSerialization memberSerialization)

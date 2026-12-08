@@ -1,7 +1,3 @@
-using System.IO.Compression;
-using System.Reflection;
-using BenchmarkDotNet.Attributes;
-
 // Builds the location lookup from the full-detail 2025 map, the way the first TryLocateElectorate does.
 //
 // Note that Allocated understates the JsonDocument baseline on a first load. The 64+64+128MB of

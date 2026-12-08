@@ -1,5 +1,4 @@
-﻿using System.IO.Compression;
-using GeoJSON.Net.Feature;
+﻿using GeoJSON.Net.Feature;
 using SixLabors.ImageSharp;
 using SixLabors.ImageSharp.Processing;
 

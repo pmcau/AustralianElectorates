@@ -1,15 +1,12 @@
 ﻿using NetTopologySuite.Features;
 using NetTopologySuite.Geometries;
-using NetTopologySuite.IO;
-using NetTopologySuite.IO.Esri;
-using Newtonsoft.Json;
 
 public class ElectorateToLgaMap
 {
     [Fact]
     public void ElectorateOverlapWithLga()
     {
-        using var shapeFileDataReader = Shapefile.OpenRead(Path.Combine(ProjectFiles.ProjectDirectory, @"Lga\LGA_2022_AUST_GDA2020.shp"));
+        using var shapeFileDataReader = Shapefile.OpenRead(ProjectFiles.ProjectDirectory + @"Lga\LGA_2022_AUST_GDA2020.shp");
 
         var electorateToLga = new Dictionary<string, List<string>>();
         var lgaToElectorate = new Dictionary<string, List<string>>();

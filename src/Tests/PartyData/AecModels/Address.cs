@@ -1,6 +1,4 @@
 ﻿#nullable disable
-using Newtonsoft.Json;
-
 namespace AecModels;
 
 public class Address
